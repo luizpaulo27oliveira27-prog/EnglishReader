@@ -606,7 +606,44 @@ const stories: Story[] = [
       'I check my bag and make sure everything is ready.',
       'Finally, I leave home and start my day.',
     ],
-
+    comprehensionQuestions: [
+      {
+        question: 'What does the narrator drink in the morning?',
+        options: [
+          'A cup of tea.',
+          'A glass of milk.',
+          'A cup of coffee.',
+          'A glass of water.',
+        ],
+        correctAnswer: 'A cup of coffee.',
+        explanation:
+          'No segundo parágrafo, o narrador conta que prepara o café da manhã e bebe uma xícara de café.',
+      },
+      {
+        question: 'What does the narrator do after breakfast?',
+        options: [
+          'Gets dressed.',
+          'Goes to sleep.',
+          'Leaves home.',
+          'Reads a book.',
+        ],
+        correctAnswer: 'Gets dressed.',
+        explanation:
+          'A palavra "then" significa "então" ou "em seguida". Ela indica que o narrador se veste depois do café da manhã.',
+      },
+      {
+        question: 'What does "quickly" mean in the story?',
+        options: [
+          'Cuidadosamente.',
+          'Lentamente.',
+          'Silenciosamente.',
+          'Rapidamente.',
+        ],
+        correctAnswer: 'Rapidamente.',
+        explanation:
+          'A palavra "quickly" significa "rapidamente" e descreve a maneira como o narrador se veste.',
+      },
+    ],
   },
   {
     id: 'at-the-supermarket',
@@ -625,6 +662,44 @@ const stories: Story[] = [
       'I check the price of each product.',
       'Some products are cheap, but others are expensive.',
       'I choose what I need and pay at the checkout.',
+    ],
+    comprehensionQuestions: [
+      {
+        question: 'Why does the narrator go to the supermarket?',
+        options: [
+          'To meet friends.',
+          'To buy some food.',
+          'To look for a job.',
+          'To buy clothes.',
+        ],
+        correctAnswer: 'To buy some food.',
+        explanation:
+          'No primeiro parágrafo, o narrador explica que vai ao supermercado para comprar alimentos. A expressão "to buy" indica a finalidade da ação.',
+      },
+      {
+        question: 'What does the narrator check before buying?',
+        options: [
+          'The color of each product.',
+          'The size of the supermarket.',
+          'The price of each product.',
+          'The opening hours.',
+        ],
+        correctAnswer: 'The price of each product.',
+        explanation:
+          'No terceiro parágrafo, o narrador verifica o preço de cada produto. A palavra "each" significa "cada".',
+      },
+      {
+        question: 'What is the opposite of "cheap"?',
+        options: [
+          'Expensive.',
+          'Beautiful.',
+          'Small.',
+          'Fresh.',
+        ],
+        correctAnswer: 'Expensive.',
+        explanation:
+          'A palavra "cheap" significa "barato", enquanto "expensive" significa "caro". São palavras de sentidos opostos, chamadas de antônimos.',
+      },
     ],
   },
   {
@@ -653,6 +728,44 @@ const stories: Story[] = [
       'We collected vegetables together and prepared a delicious lunch. Although the work was tiring, it was a lot of fun.',
       'In the afternoon, we walked near the river and talked about our childhood memories. We spent the evening with our grandparents.',
       'On Sunday, we had breakfast together and returned home. It was a wonderful weekend, and we promised to visit again soon.',
+    ],
+    comprehensionQuestions: [
+      {
+        question: 'How long did the journey to the countryside take?',
+        options: [
+          'One hour.',
+          'Two hours.',
+          'Three hours.',
+          'Four hours.',
+        ],
+        correctAnswer: 'Three hours.',
+        explanation:
+          'No terceiro parágrafo, o narrador diz "The journey took three hours". A palavra "took" é o passado irregular de "take" e, nesse contexto, significa "levou" ou "demorou". A expressão "How long" é utilizada para perguntar sobre a duração de algo.',
+      },
+      {
+        question: 'What did the family do after visiting the garden?',
+        options: [
+          'They returned to the city.',
+          'They collected vegetables and prepared lunch.',
+          'They went to sleep.',
+          'They visited another farm.',
+        ],
+        correctAnswer: 'They collected vegetables and prepared lunch.',
+        explanation:
+          'No quinto parágrafo, a família conta que recolheu vegetais e preparou o almoço. Os verbos "collected" e "prepared" estão no Simple Past. São verbos regulares, que recebem a terminação -ed para expressar ações concluídas no passado.',
+      },
+      {
+        question: 'What does "although" express in the story?',
+        options: [
+          'A reason for something.',
+          'A sequence of events.',
+          'A contrast between two ideas.',
+          'A condition for something to happen.',
+        ],
+        correctAnswer: 'A contrast between two ideas.',
+        explanation:
+          'Na frase "Although the work was tiring, it was a lot of fun", a palavra "although" significa "embora" ou "apesar de". Ela estabelece um contraste: embora o trabalho fosse cansativo, foi muito divertido. Diferentemente de "because", que indica uma causa, "although" apresenta ideias contrastantes.',
+      },
     ],
   },
   {
@@ -683,6 +796,44 @@ const stories: Story[] = [
       'After lunch, we wanted to take the bus, but we missed it. Instead, we walked through the city center and enjoyed the afternoon.',
       'It was a busy day, but we had a wonderful time together.',
     ],
+    comprehensionQuestions: [
+      {
+        question: 'Why did they decide to take the subway?',
+        options: [
+          'Because the streets were crowded.',
+          'Because the museum was closed.',
+          'Because they missed the train.',
+          'Because they wanted to visit a station.',
+        ],
+        correctAnswer: 'Because the streets were crowded.',
+        explanation:
+          'No segundo parágrafo, a palavra "so" conecta uma situação à sua consequência. As ruas estavam lotadas, por isso decidiram pegar o metrô. "Because" apresenta a causa, enquanto "so" apresenta a consequência. Exemplo: "I was tired, so I went home" (Eu estava cansado, por isso fui para casa).',
+      },
+      {
+        question: 'Where did they wait when they arrived at the museum?',
+        options: [
+          'Inside the subway station.',
+          'Behind the museum.',
+          'Near the entrance.',
+          'Across the street.',
+        ],
+        correctAnswer: 'Near the entrance.',
+        explanation:
+          'No quarto parágrafo, eles esperaram perto da entrada. A palavra "near" significa "perto de", enquanto "behind" significa "atrás de" e "across the street" significa "do outro lado da rua". Observe também o uso de "arrived at" para indicar a chegada a um local específico.',
+      },
+      {
+        question: 'What did they do instead of taking the bus?',
+        options: [
+          'They took a taxi.',
+          'They walked through the city center.',
+          'They returned to the museum.',
+          'They waited for another bus.',
+        ],
+        correctAnswer: 'They walked through the city center.',
+        explanation:
+          'Como perderam o ônibus, decidiram caminhar pelo centro da cidade. A expressão "instead of" significa "em vez de" e, quando seguida de um verbo, normalmente utilizamos a forma -ing. Exemplo: "I walked instead of driving" (Eu caminhei em vez de dirigir). Já "instead", utilizado sozinho, pode significar "em vez disso".',
+      },
+    ],
   },
   {
     id: 'a-day-at-work',
@@ -710,6 +861,44 @@ const stories: Story[] = [
       'They had a short break and talked about their plans for the weekend.',
       'After lunch, Emma checked the report and completed it before the deadline.',
       'At the end of the day, she was tired, but she felt happy because she had done a good job.',
+    ],
+    comprehensionQuestions: [
+      {
+        question: 'What did Emma’s manager ask her to do?',
+        options: [
+          'To organize a meeting.',
+          'To contact a customer.',
+          'To prepare a report.',
+          'To change her schedule.',
+        ],
+        correctAnswer: 'To prepare a report.',
+        explanation:
+          'No terceiro parágrafo, o gerente pediu que Emma preparasse um relatório. A estrutura "ask someone to do something" significa pedir que alguém faça algo. Exemplo: "I asked him to help me" (Eu pedi que ele me ajudasse). Nesse contexto, "ask" significa pedir, e não perguntar.',
+      },
+      {
+        question: 'When did Emma complete the report?',
+        options: [
+          'Before the deadline.',
+          'After the deadline.',
+          'During her break.',
+          'Before arriving at work.',
+        ],
+        correctAnswer: 'Before the deadline.',
+        explanation:
+          'Emma concluiu o relatório antes do prazo. A palavra "deadline" significa prazo final. A expressão "before the deadline" significa antes do prazo, enquanto "after the deadline" significa depois do prazo. Outra expressão comum no ambiente profissional é "meet a deadline", que significa cumprir um prazo.',
+      },
+      {
+        question: 'Why did Emma feel happy at the end of the day?',
+        options: [
+          'Because she received a promotion.',
+          'Because she finished work early.',
+          'Because she had a long break.',
+          'Because she had done a good job.',
+        ],
+        correctAnswer: 'Because she had done a good job.',
+        explanation:
+          'Emma estava feliz porque havia feito um bom trabalho. A estrutura "had done" está no Past Perfect, formado por "had" seguido do particípio passado do verbo. Nesse caso, indica que o bom trabalho aconteceu antes de ela se sentir feliz. Observe também que "do a good job" significa fazer um bom trabalho.',
+      },
     ],
   },
   {
@@ -740,6 +929,44 @@ const stories: Story[] = [
       'She told him to get plenty of rest and drink enough water.',
       'Daniel followed her advice and stayed home for a few days.',
       'Soon, he began to feel better and hoped to recover completely before the weekend.',
+    ],
+    comprehensionQuestions: [
+      {
+        question: 'Why did Daniel decide to make a doctor’s appointment?',
+        options: [
+          'Because he needed a new job.',
+          'Because he was feeling sick.',
+          'Because he wanted to visit a friend.',
+          'Because he had a routine examination.',
+        ],
+        correctAnswer: 'Because he was feeling sick.',
+        explanation:
+          'Daniel estava com dor de cabeça, dor de garganta, febre e tosse. Em inglês, utilizamos "have" para descrever muitos sintomas, como "I have a headache" (Estou com dor de cabeça) e "I have a fever" (Estou com febre). A expressão "make an appointment" significa marcar uma consulta ou um compromisso.',
+      },
+      {
+        question: 'How long had Daniel been feeling tired?',
+        options: [
+          'For two weeks.',
+          'For three days.',
+          'For one month.',
+          'For two days.',
+        ],
+        correctAnswer: 'For two days.',
+        explanation:
+          'Daniel explicou que estava se sentindo cansado havia dois dias. A estrutura "had been feeling" está no Past Perfect Continuous, utilizado para indicar uma ação ou situação que vinha acontecendo antes de outro momento no passado. Observe também a diferença entre "for", que indica duração, como "for two days", e "since", que indica o início de uma situação, como "since Monday".',
+      },
+      {
+        question: 'What did the doctor tell Daniel to do?',
+        options: [
+          'Exercise and go back to work.',
+          'Get plenty of rest and drink enough water.',
+          'Go to the supermarket.',
+          'Stay awake during the night.',
+        ],
+        correctAnswer: 'Get plenty of rest and drink enough water.',
+        explanation:
+          'A médica orientou Daniel a descansar bastante e beber água suficiente. A estrutura "tell someone to do something" é utilizada para transmitir instruções ou orientações. A expressão "plenty of" significa bastante ou uma quantidade abundante, enquanto "enough" significa suficiente. Exemplo: "I have enough time" (Eu tenho tempo suficiente).',
+      },
     ],
   },
   {
@@ -777,6 +1004,44 @@ const stories: Story[] = [
       "Emma: Perfect! I'll invite Sarah too. I think she would like to come.",
       "James: Good idea! We have a plan, then.",
       "Emma: See you on Saturday!",
+    ],
+    comprehensionQuestions: [
+      {
+        question: 'Why does Emma say "Would you like to join me?"',
+        options: [
+          'To ask for directions.',
+          'To invite James to the cinema.',
+          'To cancel her plans.',
+          'To ask James for help.',
+        ],
+        correctAnswer: 'To invite James to the cinema.',
+        explanation:
+          'A expressão "Would you like to...?" é uma maneira educada de fazer convites. Diferentemente de "Do you want to...?", que significa "Você quer...?", ela transmite um tom mais gentil. Exemplo: "Would you like to have dinner with us?" (Você gostaria de jantar conosco?).',
+      },
+      {
+        question: 'What does Emma mean when she says "I’d prefer an action movie"?',
+        options: [
+          'She does not like movies.',
+          'She wants to cancel the invitation.',
+          'She would rather watch an action movie.',
+          'She has already watched the movie.',
+        ],
+        correctAnswer: 'She would rather watch an action movie.',
+        explanation:
+          'Emma está expressando sua preferência por um filme de ação. A contração "I’d", nesse contexto, significa "I would". Tanto "I would prefer" quanto "I would rather" são utilizados para expressar preferências. Observe a diferença: "I would prefer to stay home" e "I would rather stay home" significam "Eu preferiria ficar em casa", mas após "would rather" não utilizamos "to".',
+      },
+      {
+        question: 'What time did Emma and James agree to meet?',
+        options: [
+          'At seven thirty.',
+          'At six o’clock.',
+          'At seven o’clock.',
+          'At six thirty.',
+        ],
+        correctAnswer: 'At six thirty.',
+        explanation:
+          'James sugeriu que se encontrassem às seis e meia, antes do horário proposto para o cinema. A expressão "half past six" significa 6:30. Em inglês, "quarter past six" significa 6:15, enquanto "quarter to seven" significa 6:45. Observe também que utilizamos a preposição "at" antes de horários específicos.',
+      },
     ],
   },
 ];
