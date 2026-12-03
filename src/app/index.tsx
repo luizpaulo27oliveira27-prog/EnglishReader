@@ -65,6 +65,96 @@ const englishLevels: EnglishLevel[] = [
 ];
 
 const words: Record<string, Word> = {
+  family: {
+    word: 'family',
+    meaning: 'família',
+    pronunciation: 'fé-mâ-li',
+    example: 'I love my family.',
+  },
+  mother: {
+    word: 'mother',
+    meaning: 'mãe',
+    pronunciation: 'mâ-dher',
+    example: 'My mother likes to cook.',
+  },
+  father: {
+    word: 'father',
+    meaning: 'pai',
+    pronunciation: 'fá-dher',
+    example: 'My father works every day.',
+  },
+  brother: {
+    word: 'brother',
+    meaning: 'irmão',
+    pronunciation: 'brâ-dher',
+    example: 'My brother likes football.',
+  },
+  sister: {
+    word: 'sister',
+    meaning: 'irmã',
+    pronunciation: 'sís-ter',
+    example: 'My sister loves music.',
+  },
+  parents: {
+    word: 'parents',
+    meaning: 'pais (pai e mãe)',
+    pronunciation: 'pé-rents',
+    example: 'I live with my parents.',
+  },
+  together: {
+    word: 'together',
+    meaning: 'juntos / juntas',
+    pronunciation: 'tâ-gué-dher',
+    example: 'We eat dinner together.',
+  },
+  younger: {
+    word: 'younger',
+    meaning: 'mais jovem / mais novo',
+    pronunciation: 'iâng-guer',
+    example: 'My sister is younger than me.',
+  },
+  older: {
+    word: 'older',
+    meaning: 'mais velho / mais velha',
+    pronunciation: 'ôul-der',
+    example: 'I have an older brother.',
+  },
+  live: {
+    word: 'live',
+    meaning: 'morar / viver',
+    pronunciation: 'liv',
+    example: 'We live in a small house.',
+  },
+  cook: {
+    word: 'cook',
+    meaning: 'cozinhar / cozinheiro',
+    pronunciation: 'kuk',
+    example: 'I like to cook with my mother.',
+  },
+  house: {
+    word: 'house',
+    meaning: 'casa',
+    pronunciation: 'háus',
+    example: 'Our house has three bedrooms.',
+  },
+  weekend: {
+    word: 'weekend',
+    meaning: 'fim de semana',
+    pronunciation: 'uík-end',
+    example: 'We visit our grandparents on the weekend.',
+  },
+  usually: {
+    word: 'usually',
+    meaning: 'geralmente / habitualmente',
+    pronunciation: 'iú-juâ-li',
+    example: 'We usually have lunch together.',
+  },
+  each: {
+    word: 'each',
+    meaning: 'cada / cada um',
+    pronunciation: 'iitch',
+    example: 'Each person has a different hobby.',
+  },
   walk: {
     word: 'walk',
     meaning: 'caminhar / caminhada',
@@ -500,6 +590,24 @@ const words: Record<string, Word> = {
 };
 
 const expressionDictionary: Record<string, Expression> = {
+  'spend time together': {
+    phrase: 'Spend time together',
+    meaning: 'Passar tempo juntos',
+    pronunciation: 'spénd táim tâ-gué-dher',
+    example: 'My family likes to spend time together.',
+  },
+  'help each other': {
+    phrase: 'Help each other',
+    meaning: 'Ajudar uns aos outros',
+    pronunciation: 'hélp iitch â-dher',
+    example: 'My brother and I help each other.',
+  },
+  'have dinner': {
+    phrase: 'Have dinner',
+    meaning: 'Jantar / fazer a refeição da noite',
+    pronunciation: 'hév dí-ner',
+    example: 'We have dinner together every evening.',
+  },
   "what's up": {
     phrase: "What's up?",
     meaning: 'E aí? / Tudo bem? / O que houve?',
@@ -530,6 +638,81 @@ const SAVED_WORDS_KEY = '@englishreader_saved_words';
 const SAVED_EXPRESSIONS_KEY = '@englishreader_saved_expressions';
 
 const stories: Story[] = [
+  {
+    id: 'my-family',
+    title: 'My Family',
+    level: 'A1',
+    words: [
+      'family',
+      'mother',
+      'father',
+      'brother',
+      'sister',
+      'parents',
+      'together',
+      'younger',
+      'older',
+      'live',
+      'cook',
+      'house',
+      'weekend',
+      'usually',
+      'each',
+    ],
+    expressions: [
+      'spend time together',
+      'help each other',
+      'have dinner',
+    ],
+    paragraphs: [
+      'My name is Lucas, and I have a wonderful family.',
+      'I live with my parents in a small house.',
+      'My mother likes to cook, and my father loves music.',
+      'I have a younger sister and an older brother.',
+      'We each have different hobbies, but we always help each other.',
+      'We usually have dinner together in the evening.',
+      'On the weekend, we like to spend time together.',
+      'I feel happy when I am with my family.',
+    ],
+    comprehensionQuestions: [
+      {
+        question: 'Who does Lucas live with?',
+        options: [
+          'His friends.',
+          'His grandparents.',
+          'His parents.',
+          'His colleagues.',
+        ],
+        correctAnswer: 'His parents.',
+        explanation:
+          'Lucas mora com seus pais. No texto, ele utiliza "my parents" (meus pais), pois está falando sobre si mesmo. Na resposta, utilizamos "his parents" (os pais dele), pois estamos falando sobre Lucas. Os possessivos "my", "your", "his", "her", "our" e "their" indicam a quem algo ou alguém está relacionado.',
+      },
+      {
+        question: 'Who is older than Lucas?',
+        options: [
+          'His brother.',
+          'His sister.',
+          'His younger sister.',
+          'Both his brother and sister.',
+        ],
+        correctAnswer: 'His brother.',
+        explanation:
+          'Lucas tem um irmão mais velho e uma irmã mais nova. As palavras "older" e "younger" são comparativos de "old" e "young". Utilizamos "than" para estabelecer uma comparação. Exemplo: "My brother is older than me" (Meu irmão é mais velho do que eu).',
+      },
+      {
+        question: 'What does Lucas usually do with his family in the evening?',
+        options: [
+          'He plays football.',
+          'He visits his friends.',
+          'He goes to school.',
+          'He has dinner with them.',
+        ],
+        correctAnswer: 'He has dinner with them.',
+        explanation:
+          'Lucas geralmente janta com sua família. A palavra "usually" significa geralmente e indica a frequência de uma atividade. Outros advérbios de frequência são "always" (sempre), "often" (frequentemente), "sometimes" (às vezes) e "never" (nunca). Normalmente, esses advérbios aparecem antes do verbo principal, como em "I usually study English" (Eu geralmente estudo inglês).',
+      },
+    ],
+  },
   {
     id: 'walk-in-the-park',
     title: 'A Walk in the Park',
