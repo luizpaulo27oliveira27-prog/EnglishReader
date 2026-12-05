@@ -65,6 +65,108 @@ const englishLevels: EnglishLevel[] = [
 ];
 
 const words: Record<string, Word> = {
+  bedroom: {
+    word: 'bedroom',
+    meaning: 'quarto',
+    pronunciation: 'béd-rum',
+    example: 'My bedroom is small but comfortable.',
+  },
+  kitchen: {
+    word: 'kitchen',
+    meaning: 'cozinha',
+    pronunciation: 'kí-tchen',
+    example: 'My mother likes to cook in the kitchen.',
+  },
+  bathroom: {
+    word: 'bathroom',
+    meaning: 'banheiro',
+    pronunciation: 'béth-rum',
+    example: 'The bathroom is next to my bedroom.',
+  },
+  room: {
+    word: 'room',
+    meaning: 'cômodo / quarto / sala',
+    pronunciation: 'rum',
+    example: 'This room has two windows.',
+  },
+  table: {
+    word: 'table',
+    meaning: 'mesa',
+    pronunciation: 'têi-bol',
+    example: 'There is a book on the table.',
+  },
+  chair: {
+    word: 'chair',
+    meaning: 'cadeira',
+    pronunciation: 'tchér',
+    example: 'I sit on a chair near the window.',
+  },
+  bed: {
+    word: 'bed',
+    meaning: 'cama',
+    pronunciation: 'béd',
+    example: 'My bed is very comfortable.',
+  },
+  window: {
+    word: 'window',
+    meaning: 'janela',
+    pronunciation: 'uín-dou',
+    example: 'I open the window every morning.',
+  },
+  door: {
+    word: 'door',
+    meaning: 'porta',
+    pronunciation: 'dór',
+    example: 'Please close the door.',
+  },
+  garden: {
+    word: 'garden',
+    meaning: 'jardim / horta',
+    pronunciation: 'gár-den',
+    example: 'My father works in the garden.',
+  },
+  comfortable: {
+    word: 'comfortable',
+    meaning: 'confortável',
+    pronunciation: 'câmf-ter-bol',
+    example: 'This sofa is very comfortable.',
+  },
+  clean: {
+    word: 'clean',
+    meaning: 'limpo / limpar',
+    pronunciation: 'klin',
+    example: 'We keep our house clean.',
+  },
+  small: {
+    word: 'small',
+    meaning: 'pequeno / pequena',
+    pronunciation: 'smól',
+    example: 'We live in a small house.',
+  },
+  behind: {
+    word: 'behind',
+    meaning: 'atrás de',
+    pronunciation: 'bi-háind',
+    example: 'The garden is behind the house.',
+  },
+  between: {
+    word: 'between',
+    meaning: 'entre',
+    pronunciation: 'bi-tuín',
+    example: 'The table is between two chairs.',
+  },
+  floor: {
+    word: 'floor',
+    meaning: 'chão / piso / andar',
+    pronunciation: 'flór',
+    example: 'There is a bag on the floor.',
+  },
+  sofa: {
+    word: 'sofa',
+    meaning: 'sofá',
+    pronunciation: 'sôu-fâ',
+    example: 'My family likes to sit on the sofa.',
+  },
   family: {
     word: 'family',
     meaning: 'família',
@@ -590,6 +692,36 @@ const words: Record<string, Word> = {
 };
 
 const expressionDictionary: Record<string, Expression> = {
+  'there is': {
+    phrase: 'There is',
+    meaning: 'Há / existe / tem (singular ou incontável)',
+    pronunciation: 'dhér iz',
+    example: 'There is a table in the kitchen.',
+  },
+  'there are': {
+    phrase: 'There are',
+    meaning: 'Há / existem / tem (plural)',
+    pronunciation: 'dhér ár',
+    example: 'There are two chairs in the kitchen.',
+  },
+  'living room': {
+    phrase: 'Living room',
+    meaning: 'Sala de estar',
+    pronunciation: 'lí-ving rum',
+    example: 'My family watches TV in the living room.',
+  },
+  'next to': {
+    phrase: 'Next to',
+    meaning: 'Ao lado de',
+    pronunciation: 'nékst tu',
+    example: 'The bed is next to the window.',
+  },
+  'in front of': {
+    phrase: 'In front of',
+    meaning: 'Em frente a / na frente de',
+    pronunciation: 'in frânt âv',
+    example: 'There is a garden in front of my house.',
+  },
   'spend time together': {
     phrase: 'Spend time together',
     meaning: 'Passar tempo juntos',
@@ -638,6 +770,94 @@ const SAVED_WORDS_KEY = '@englishreader_saved_words';
 const SAVED_EXPRESSIONS_KEY = '@englishreader_saved_expressions';
 
 const stories: Story[] = [
+  {
+    id: 'my-house',
+    title: 'My House',
+    level: 'A1',
+    words: [
+      'house',
+      'bedroom',
+      'kitchen',
+      'bathroom',
+      'room',
+      'table',
+      'chair',
+      'bed',
+      'window',
+      'door',
+      'garden',
+      'comfortable',
+      'clean',
+      'small',
+      'behind',
+      'between',
+      'floor',
+      'sofa',
+      'family',
+      'cook',
+      'usually',
+      'together',
+    ],
+    expressions: [
+      'there is',
+      'there are',
+      'living room',
+      'next to',
+      'in front of',
+      'have dinner',
+      'spend time together',
+    ],
+    paragraphs: [
+      'I live with my family in a small but comfortable house.',
+      'There are three bedrooms, a kitchen, a bathroom, and a living room.',
+      'My bedroom is my favorite room. My bed is next to the window, and there is a chair near the door.',
+      'In the kitchen, there is a table with four chairs. My mother likes to cook there.',
+      'We usually have dinner together in the kitchen.',
+      'In the living room, there is a comfortable sofa in front of the television.',
+      'The bathroom is between two bedrooms. We always keep the floor clean.',
+      'There is a beautiful garden behind our house.',
+      'On the weekend, my family and I like to spend time together in the garden.',
+      'Our house is not very big, but I love living here.',
+    ],
+    comprehensionQuestions: [
+      {
+        question: 'How many bedrooms are there in the house?',
+        options: [
+          'There is one bedroom.',
+          'There are two bedrooms.',
+          'There are three bedrooms.',
+          'There are four bedrooms.',
+        ],
+        correctAnswer: 'There are three bedrooms.',
+        explanation:
+          'A casa possui três quartos. Utilizamos "there is" para indicar a existência de algo no singular e "there are" para o plural. Para fazer perguntas, invertemos a ordem: "Is there a bathroom?" (Há um banheiro?) e "Are there two bedrooms?" (Há dois quartos?). A expressão "how many" é utilizada para perguntar a quantidade de coisas que podemos contar.',
+      },
+      {
+        question: 'Where is the comfortable sofa?',
+        options: [
+          'Behind the house.',
+          'In front of the television.',
+          'Next to the kitchen door.',
+          'Between two beds.',
+        ],
+        correctAnswer: 'In front of the television.',
+        explanation:
+          'O sofá confortável está em frente à televisão. A expressão "in front of" significa em frente a, enquanto "behind" significa atrás de, "next to" significa ao lado de e "between" significa entre. Essas expressões são chamadas de preposições ou locuções prepositivas de lugar e ajudam a descrever a localização de pessoas e objetos.',
+      },
+      {
+        question: 'What does "our house" mean?',
+        options: [
+          'Minha casa.',
+          'A casa deles.',
+          'Nossa casa.',
+          'Sua casa.',
+        ],
+        correctAnswer: 'Nossa casa.',
+        explanation:
+          'A palavra "our" significa nosso ou nossa e indica que algo está relacionado a nós. Observe a diferença entre "we" (nós) e "our" (nosso ou nossa). Exemplo: "We love our house" (Nós amamos nossa casa). Utilizamos "we" como sujeito da frase e "our" antes de um substantivo para indicar posse ou relação.',
+      },
+    ],
+  },
   {
     id: 'my-family',
     title: 'My Family',
