@@ -65,6 +65,126 @@ const englishLevels: EnglishLevel[] = [
 ];
 
 const words: Record<string, Word> = {
+  restaurant: {
+    word: 'restaurant',
+    meaning: 'restaurante',
+    pronunciation: 'rés-tâ-rant',
+    example: 'We usually have dinner at this restaurant.',
+  },
+  menu: {
+    word: 'menu',
+    meaning: 'cardápio / menu',
+    pronunciation: 'mén-iu',
+    example: 'Can I see the menu, please?',
+  },
+  waiter: {
+    word: 'waiter',
+    meaning: 'garçom',
+    pronunciation: 'uêi-ter',
+    example: 'The waiter brings our food.',
+  },
+  customer: {
+    word: 'customer',
+    meaning: 'cliente / consumidor',
+    pronunciation: 'câs-tâ-mer',
+    example: 'The customer is ready to order.',
+  },
+  order: {
+    word: 'order',
+    meaning: 'pedir / pedido / ordem',
+    pronunciation: 'ór-der',
+    example: 'I would like to order some food.',
+  },
+  meal: {
+    word: 'meal',
+    meaning: 'refeição',
+    pronunciation: 'miil',
+    example: 'Breakfast is my favorite meal.',
+  },
+  chicken: {
+    word: 'chicken',
+    meaning: 'frango / galinha',
+    pronunciation: 'tchí-ken',
+    example: 'I would like some chicken.',
+  },
+  rice: {
+    word: 'rice',
+    meaning: 'arroz',
+    pronunciation: 'ráis',
+    example: 'We have chicken and rice for lunch.',
+  },
+  salad: {
+    word: 'salad',
+    meaning: 'salada',
+    pronunciation: 'sé-lâd',
+    example: 'She usually eats a salad for lunch.',
+  },
+  soup: {
+    word: 'soup',
+    meaning: 'sopa',
+    pronunciation: 'suup',
+    example: 'The soup is hot and delicious.',
+  },
+  water: {
+    word: 'water',
+    meaning: 'água',
+    pronunciation: 'uó-ter',
+    example: 'Can I have some water, please?',
+  },
+  juice: {
+    word: 'juice',
+    meaning: 'suco',
+    pronunciation: 'djuus',
+    example: 'I drink orange juice every morning.',
+  },
+  tea: {
+    word: 'tea',
+    meaning: 'chá',
+    pronunciation: 'tii',
+    example: 'My mother prefers tea to coffee.',
+  },
+  bill: {
+    word: 'bill',
+    meaning: 'conta / fatura',
+    pronunciation: 'bil',
+    example: 'Can I have the bill, please?',
+  },
+  delicious: {
+    word: 'delicious',
+    meaning: 'delicioso / saboroso',
+    pronunciation: 'di-lí-shâs',
+    example: 'The food is delicious.',
+  },
+  hungry: {
+    word: 'hungry',
+    meaning: 'com fome',
+    pronunciation: 'hân-gri',
+    example: 'I am hungry. Let’s have dinner.',
+  },
+  thirsty: {
+    word: 'thirsty',
+    meaning: 'com sede',
+    pronunciation: 'thâr-sti',
+    example: 'I am thirsty and need some water.',
+  },
+  drink: {
+    word: 'drink',
+    meaning: 'beber / bebida',
+    pronunciation: 'drink',
+    example: 'What would you like to drink?',
+  },
+  food: {
+    word: 'food',
+    meaning: 'comida / alimento',
+    pronunciation: 'fuud',
+    example: 'My father likes Italian food.',
+  },
+  dessert: {
+    word: 'dessert',
+    meaning: 'sobremesa',
+    pronunciation: 'di-zârt',
+    example: 'Would you like some dessert?',
+  },
   bedroom: {
     word: 'bedroom',
     meaning: 'quarto',
@@ -692,6 +812,42 @@ const words: Record<string, Word> = {
 };
 
 const expressionDictionary: Record<string, Expression> = {
+  "i'd like": {
+    phrase: "I'd like",
+    meaning: 'Eu gostaria de / Eu gostaria',
+    pronunciation: 'áid láik',
+    example: "I'd like some chicken and rice, please.",
+  },
+  'can i have': {
+    phrase: 'Can I have...?',
+    meaning: 'Pode me trazer...? / Posso pedir...?',
+    pronunciation: 'kén ai hév',
+    example: 'Can I have some water, please?',
+  },
+  'ready to order': {
+    phrase: 'Ready to order',
+    meaning: 'Pronto para fazer o pedido',
+    pronunciation: 'ré-di tu ór-der',
+    example: 'Are you ready to order?',
+  },
+  'anything else': {
+    phrase: 'Anything else?',
+    meaning: 'Algo mais? / Mais alguma coisa?',
+    pronunciation: 'éni-thing éls',
+    example: 'Would you like anything else?',
+  },
+  'for here or to go': {
+    phrase: 'For here or to go?',
+    meaning: 'Para comer aqui ou para levar?',
+    pronunciation: 'for hír or tu gôu',
+    example: 'Is that for here or to go?',
+  },
+  'keep the change': {
+    phrase: 'Keep the change',
+    meaning: 'Fique com o troco',
+    pronunciation: 'kiip dhâ tchêindj',
+    example: 'Thank you! Keep the change.',
+  },
   'there is': {
     phrase: 'There is',
     meaning: 'Há / existe / tem (singular ou incontável)',
@@ -770,6 +926,101 @@ const SAVED_WORDS_KEY = '@englishreader_saved_words';
 const SAVED_EXPRESSIONS_KEY = '@englishreader_saved_expressions';
 
 const stories: Story[] = [
+  {
+    id: 'at-the-restaurant',
+    title: 'At the Restaurant',
+    level: 'A1',
+    words: [
+      'restaurant',
+      'menu',
+      'waiter',
+      'customer',
+      'order',
+      'meal',
+      'chicken',
+      'rice',
+      'salad',
+      'soup',
+      'water',
+      'juice',
+      'tea',
+      'bill',
+      'delicious',
+      'hungry',
+      'thirsty',
+      'drink',
+      'food',
+      'dessert',
+      'coffee',
+      'ready',
+    ],
+    expressions: [
+      "i'd like",
+      'can i have',
+      'ready to order',
+      'anything else',
+      'for here or to go',
+      'keep the change',
+      'would you like to',
+    ],
+    paragraphs: [
+      "It's lunchtime, and Anna is hungry and thirsty. She goes to a small restaurant.",
+      "Waiter: Good afternoon! Here is the menu.",
+      "Customer: Thank you! Do you have any soup?",
+      "Waiter: Yes, we have chicken soup. Are you ready to order?",
+      "Customer: Yes, I'd like some chicken, rice, and a salad, please.",
+      "Waiter: What would you like to drink? We have water, juice, and tea.",
+      "Customer: Can I have some orange juice, please?",
+      "After the meal, Anna feels happy. The food is delicious.",
+      "Waiter: Would you like to have some dessert?",
+      "Customer: No, thank you. But I'd like a coffee.",
+      "Waiter: For here or to go?",
+      "Customer: To go, please.",
+      "Waiter: Of course! Anything else?",
+      "Customer: No, thank you. Can I have the bill, please?",
+      "Anna pays for her meal.",
+      "Customer: Thank you! Keep the change.",
+      "Waiter: Thank you! Have a nice day!",
+    ],
+    comprehensionQuestions: [
+      {
+        question: 'What does Anna order for her meal?',
+        options: [
+          'Some soup and bread.',
+          'Some chicken, rice, and a salad.',
+          'Some fish and vegetables.',
+          'Some chicken and a dessert.',
+        ],
+        correctAnswer: 'Some chicken, rice, and a salad.',
+        explanation:
+          'Anna pede frango, arroz e uma salada. Utilizamos "some" para indicar uma quantidade não especificada, como em "some rice" (um pouco de arroz). Já "any" é frequentemente utilizado em perguntas e frases negativas, como "Do you have any soup?" (Vocês têm alguma sopa?). Entretanto, também utilizamos "some" em pedidos educados, como "Can I have some water, please?" (Pode me trazer um pouco de água, por favor?).',
+      },
+      {
+        question: 'What does Anna ask for after refusing dessert?',
+        options: [
+          'A cup of tea.',
+          'A glass of water.',
+          'Some orange juice.',
+          'A coffee.',
+        ],
+        correctAnswer: 'A coffee.',
+        explanation:
+          'Anna recusa a sobremesa e pede um café utilizando "I’d like a coffee". A contração "I’d like" significa "I would like" (Eu gostaria). A palavra "coffee" normalmente é incontável quando falamos da bebida em geral, mas podemos dizer "a coffee" quando pedimos uma xícara ou porção. Exemplo: "Two coffees, please" (Dois cafés, por favor).',
+      },
+      {
+        question: 'What does Anna mean when she says "Keep the change"?',
+        options: [
+          'The waiter can keep the extra money.',
+          'She wants to change her order.',
+          'She wants her money back.',
+          'She wants a different meal.',
+        ],
+        correctAnswer: 'The waiter can keep the extra money.',
+        explanation:
+          'Anna permite que o garçom fique com o troco. A palavra "change" possui diferentes significados dependendo do contexto. Em "Keep the change", significa troco. Em "I want to change my order", significa alterar ou mudar. Já "keep" significa manter, guardar ou ficar com algo. Aprender palavras dentro de diferentes contextos ajuda a compreender seus significados naturais.',
+      },
+    ],
+  },
   {
     id: 'my-house',
     title: 'My House',
