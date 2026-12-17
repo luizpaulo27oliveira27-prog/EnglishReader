@@ -3167,8 +3167,16 @@ export default function HomeScreen() {
   const [savedExpressions, setSavedExpressions] = useState<string[]>([]);
   const [searchSavedWords, setSearchSavedWords] = useState('');
   const [searchSavedExpressions, setSearchSavedExpressions] = useState('');
+  const normalizeSearchText = (text: string) => {
+    return text
+      .toLowerCase()
+      .replace(/[\s-]/g, '');
+  };
+
+  const normalizedSearch = normalizeSearchText(searchSavedWords);
+
   const filteredSavedWords = savedWords.filter((word) =>
-    word.toLowerCase().includes(searchSavedWords.trim().toLowerCase())
+    normalizeSearchText(word).includes(normalizedSearch)
   );
   const filteredSavedExpressions = savedExpressions.filter((expression) =>
     expression.toLowerCase().includes(searchSavedExpressions.trim().toLowerCase())
@@ -3205,12 +3213,24 @@ export default function HomeScreen() {
     loadSavedExpressions();
   }, []);
 
+  const normalizeWordKey = (word: string) => {
+    return word.trim().toLowerCase();
+  };
+
   const loadSavedWords = async () => {
     try {
       const saved = await AsyncStorage.getItem(SAVED_WORDS_KEY);
 
       if (saved) {
-        setSavedWords(JSON.parse(saved));
+        const parsedWords: string[] = JSON.parse(saved);
+
+        const normalizedWords = [
+          ...new Set(
+            parsedWords.map((word) => normalizeWordKey(word))
+          ),
+        ];
+
+        setSavedWords(normalizedWords);
       }
     } catch (error) {
       console.log('Erro ao carregar palavras:', error);
@@ -3281,14 +3301,16 @@ export default function HomeScreen() {
   const toggleSavedWord = async () => {
     if (!selectedWord) return;
 
+    const wordKey = normalizeWordKey(selectedWord.word);
+
     let newSavedWords: string[];
 
-    if (savedWords.includes(selectedWord.word)) {
+    if (savedWords.includes(wordKey)) {
       newSavedWords = savedWords.filter(
-        (word) => word !== selectedWord.word
+        (word) => word !== wordKey
       );
     } else {
-      newSavedWords = [...savedWords, selectedWord.word];
+      newSavedWords = [...savedWords, wordKey];
     }
 
     setSavedWords(newSavedWords);
@@ -3325,7 +3347,7 @@ export default function HomeScreen() {
   };
 
   const isSaved = selectedWord
-    ? savedWords.includes(selectedWord.word)
+    ? savedWords.includes(normalizeWordKey(selectedWord.word))
     : false;
 
   const generateReviewOptions = (correctMeaning: string) => {
